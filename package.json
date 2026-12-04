@@ -158,7 +158,7 @@
     "@rollup/plugin-node-resolve": "^15",
     "@rollup/plugin-typescript": "^11",
     "@rollup/plugin-url": "^4.0.1",
-    "@storybook/react": "6.5.11",
+    "@storybook/react": "11.0.2",
     "@types/luxon": "^3",
     "@wdio/cli": "^7.9.0",
     "@wdio/codemod": "^0.9.0",
